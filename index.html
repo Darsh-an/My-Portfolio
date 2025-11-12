@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Darshan M -Web Developer</title>
+      <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav role="navigation" aria-label="Main navigation">
+        <div class="logo" aria-hidden="true"></div>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- mobile menu button (no JS provided) -->
+        <button
+          class="mobile-menu"
+          type="button"
+          aria-controls="mobile-dropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+
+        <div class="mobile-dropdown" id="mobile-dropdown" aria-hidden="true">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero" aria-labelledby="hero-heading">
+        <div class="hero-content">
+          <h1 id="hero-heading">Darshan M</h1>
+          <p>
+           Web Developer passionate about creating clean and responsive websites.
+          </p>
+          <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about" aria-labelledby="about-title">
+        <div class="container">
+          <h2 id="about-title" class="section-title">About Me</h2>
+          <div class="about-content">
+            <div class="about-image" aria-hidden="true">
+              <img
+                src="Darsh.jpg"
+                alt="Portrait of Darshan"
+              />
+            </div>
+            <div class="about-text">
+         <h3>Passionate Front-End Developer</h3>
+         <p>
+             I'm a dedicated web developer with a strong foundation in HTML, CSS, and
+            JavaScript. I enjoy creating clean, responsive, and user-friendly websites
+             that bring ideas to life.
+         </p>
+        <p>
+   My journey in tech began with curiosity about how the web works, and it has
+  grown into a passion for designing and developing interactive web pages.
+  I'm constantly learning new tools and frameworks to improve my skills and
+  build better projects every day.
+</p>
+<div class="skills" aria-label="Skills">
+  <span class="skill-tag">HTML</span>
+  <span class="skill-tag">CSS</span>
+  <span class="skill-tag">JavaScript</span>
+  <span class="skill-tag">React</span>
+  <span class="skill-tag">MySQL</span>
+  <span class="skill-tag">Responsive Design</span>
+</div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="services" aria-labelledby="services-title">
+        <div class="container">
+          <h2 id="services-title" class="section-title">Services</h2>
+          <div class="services-grid">
+            <article class="service-card" aria-labelledby="svc-web">
+              <div class="service-icon" aria-hidden="true">
+                <i class="fas fa-code"></i>
+              </div>
+              <h3 id="svc-web">Web Development</h3>
+              <p>
+                Creating responsive, fast, and modern websites using the latest
+                technologies and best practices.
+              </p>
+            </article>
+
+            <!-- <article class="service-card" aria-labelledby="svc-mobile">
+              <div class="service-icon" aria-hidden="true">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h3 id="svc-mobile">Mobile Development</h3>
+              <p>
+                Building cross-platform mobile applications that provide
+                seamless user experiences across devices.
+              </p>
+            </article>
+
+            <article class="service-card" aria-labelledby="svc-uiux">
+              <div class="service-icon" aria-hidden="true">
+                <i class="fas fa-paint-brush"></i>
+              </div>
+              <h3 id="svc-uiux">UI/UX Design</h3>
+              <p>
+                Designing intuitive interfaces and user experiences that delight
+                users and achieve business goals.
+              </p>
+            </article>
+          </div> -->
+        </div>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section id="portfolio" class="portfolio" aria-labelledby="portfolio-title">
+        <div class="container">
+          <h2 id="portfolio-title" class="section-title">My Portfolio</h2>
+          <div class="portfolio-grid">
+            <div class="portfolio-item">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1682125795272-4b81d19ea386?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZmlsbSUyMHJlZWx8ZW58MHx8MHx8fDA%3D&ixlib=rb-4.1.0&q=60&w=3000"
+                alt="Movie-App Screenshot"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-content">
+                  <h3>Movie App</h3>
+                  <p>Discover and search movies using a real-world API</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="portfolio-item">
+              <img
+                src="image.png"
+                alt="PPE Detection"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-content">
+                  <h3>PPE Detection using YoloV8</h3>
+                  <p>Detect PPE</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="portfolio-item">
+              <img
+                src="images/image.png"
+                alt="My Portfolio screenshot"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-content">
+                  <h3>My Portfolio Website</h3>
+                  <p>Personal portfolio showcasing my skills, projects, and web development journey.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <h2 id="contact-title" class="section-title">Contact Me</h2>
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Let's Connect</h3>
+              <div class="contact-item">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <span>dm403225@gmail.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <span>+91 6363381457</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                <span>Bengaluru</span>
+              </div>
+            </div>
+
+            <form class="contact-form" method="post" action="#" aria-label="Contact form">
+              <input type="text" name="name" placeholder="Your Name" required />
+              <input type="email" name="email" placeholder="Your Email" required />
+              <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="social-links" aria-label="Social links">
+        <a href="#" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+      </div>
+      <p>&copy; 2025 Darshan M. All Rights Reserved.</p>
+    </footer>
+     <script src="script.js"></script>
+  </body>
+</html>
